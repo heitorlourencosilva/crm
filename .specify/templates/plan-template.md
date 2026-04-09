@@ -34,8 +34,9 @@
 - [ ] Domain-Driven Design: Models business domain with bounded contexts, entities, value objects, and aggregates
 - [ ] Test-Driven Development: Tests written before implementation, Red-Green-Refactor cycle followed
 - [ ] SOLID Principles: Applied in all code with clean, readable implementation
-- [ ] Technology Stack Standards: Backend (.NET 10/EF Core/PostgreSQL/JWT), Frontend (React/TS/Vite/Tailwind)
+- [ ] Technology Stack Standards: Backend (.NET 10/EF Core/PostgreSQL/JWT), Frontend (React/TS/Vite/Tailwind) with Portuguese (pt-br) language
 - [ ] Component Reusability: Few, highly reusable components following atomic design principles
+- [ ] Small, Testable Tasks: Work broken into small, focused, independently testable tasks for easy review
 
 ## Project Structure
 

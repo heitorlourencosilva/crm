@@ -24,6 +24,8 @@
   - Apply Test-Driven Development: write tests before implementation
   - Ensure SOLID principles in test implementation
   - Maintain component reusability in test utilities and setup
+  - Use Portuguese (pt-br) for all documentation, comments, and user interface text
+  - Break work into small, focused, independently testable tasks for easy review
 -->
 
 ### User Story 1 - [Brief Title] (Priority: P1)
